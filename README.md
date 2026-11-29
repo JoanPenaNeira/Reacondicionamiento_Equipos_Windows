@@ -1,5 +1,3 @@
-# Reacondicionamiento_Equipos_Windows
-
 # Reacondicionar un equipo Windows: sacarlo del dominio y reinstalar Windows 11 Pro
  
 Este repo es para documentar una de las tareas que más he repetido en mis prácticas de sysadmin (estoy en 2º de ASIR). Básicamente nos llega un ordenador que estaba unido al dominio y hay que dejarlo como nuevo: sacarlo del dominio, comprobar que está todo actualizado, limpiarlo y meterle una instalación limpia de Windows 11 Pro.
